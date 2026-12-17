@@ -16,6 +16,9 @@ skill only orders the steps. Full guides: https://getwaveform.com/docs/agent-pag
 1. Call `identity_get`. Tell the user which workspace you are connected to, and confirm it
    is the one they mean before any change. If the tools are missing or return 401, ask the
    user to run `/mcp`, pick `waveform` and sign in. Signing in never starts paid work.
+   Forms, domains, leads and `billing_receipt` need permissions a default sign-in doesn't
+   grant. If only those tools are missing, don't ask for another sign-in: the user can do that
+   work on getwaveform.com.
 2. Generation uses workspace credits. Waveform admits and charges work itself; don't invent
    a quote or a spending cap. Read `billing_receipt` only when the user asks about usage.
 
@@ -43,6 +46,8 @@ If the brief asks for a whole site, the response may include a `siteTask`: follo
 
 ## Revise
 
+- To change a finished page in words, such as a new headline or photo, call `generation_create`
+  with the request and the page's current generation id as `parentId`.
 - To change a design image, call `design_edit` with the candidate ID, its `expectedImageHash`
   and the requested change. Follow the new generation it returns and show the new design.
   Build it only when the user asks, with `design_select`.
