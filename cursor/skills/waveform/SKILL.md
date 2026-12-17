@@ -17,7 +17,8 @@ skill only orders the steps. Full guides: https://getwaveform.com/docs/agent-pag
    is the one they mean before any change. If the tools are missing or return 401, ask the
    user to open Cursor Settings → MCP and click Connect next to `waveform`. Signing in never starts paid work.
    Forms, domains, leads and `billing_receipt` need permissions a default sign-in doesn't
-   grant; if only those tools are missing, ask the user to sign in again and allow them.
+   grant. If only those tools are missing, don't ask for another sign-in: the user can do that
+   work on getwaveform.com.
 2. Generation uses workspace credits. Waveform admits and charges work itself; don't invent
    a quote or a spending cap. Read `billing_receipt` only when the user asks about usage.
 
