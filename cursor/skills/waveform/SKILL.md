@@ -46,8 +46,10 @@ If the brief asks for a whole site, the response may include a `siteTask`: follo
 
 ## Revise
 
-- To change a finished page in words, such as a new headline or photo, call `generation_create`
-  with the request and the page's current generation id as `parentId`.
+- To change a finished page in words, such as a new headline or a moved button, call
+  `generation_create` with the request and the page's current generation id as `parentId`.
+  Waveform edits the saved page and keeps its design. A new image goes in `placedImages`, which
+  designs the page again. Add `rebuild: true` only when the user wants the page designed again.
 - To change a design image, call `design_edit` with the candidate ID, its `expectedImageHash`
   and the requested change. Follow the new generation it returns and show the new design.
   Build it only when the user asks, with `design_select`.
