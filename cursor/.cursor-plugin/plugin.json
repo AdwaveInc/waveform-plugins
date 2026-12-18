@@ -16,5 +16,7 @@
   ],
   "repository": "https://github.com/AdwaveInc/waveform-plugins",
   "license": "MIT",
-  "logo": ".cursor-plugin/icon.svg"
+  "logo": ".cursor-plugin/icon.svg",
+  "mcpServers": "./mcp.json",
+  "skills": "./skills/"
 }

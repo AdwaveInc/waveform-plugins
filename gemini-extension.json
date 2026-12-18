@@ -1,0 +1,10 @@
+{
+  "name": "waveform",
+  "version": "1.0.0",
+  "description": "Create, revise, download and publish Waveform landing pages and sites from Gemini CLI. Connects to your Waveform workspace with OAuth.",
+  "mcpServers": {
+    "waveform": {
+      "httpUrl": "https://getwaveform.com/mcp"
+    }
+  }
+}
