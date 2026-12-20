@@ -57,6 +57,9 @@ If the brief asks for a whole site, the response may include a `siteTask`: follo
   parent job has finished.
 - To change the page source, read `source_get`, then call `source_edit` with the edited
   `files` and the current `quality.contentHash` as `expectedContentHash`.
+  If the edited page fails a check, Waveform corrects it and keeps the strongest checked version,
+  which can change code you did not edit: compare `source_get` on the returned generation with
+  the files you sent before telling the user what changed.
 - To change a whole site, call `site_task_start` with the homepage generation id, the current
   `siteId` and the requested change.
 
@@ -109,7 +112,8 @@ Creating or revising a page never publishes it.
   `leads_list` reads saved responses, 50 at a time.
 - Only when the user asks: set or change a form's webhook destination, run `form_test` with
   `deliverToDestination: true`, call `lead_retry` (it resends a response to the destination),
-  or call `domain_disconnect`.
+  call `lead_delete` (it erases one response for good; it still counts toward the month's
+  allowance), or call `domain_disconnect`.
 - Domains: call `domain_connect` only with the hostname the user gave you, and show them the
   DNS records it returns. If its response was lost, read `hosting_get` before retrying.
   `domain_check` rechecks DNS and the certificate. `domain_disconnect` removes the hostname;
