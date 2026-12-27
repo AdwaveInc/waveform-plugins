@@ -18,4 +18,4 @@ Docs: [connect a client](https://getwaveform.com/docs/agent-clients) ·
 [quickstart](https://getwaveform.com/docs/agent-quickstart) ·
 [MCP reference](https://getwaveform.com/mcp-reference)
 
-Privacy: https://getwaveform.com/privacy · Support: https://getwaveform.com/contact or support@getwaveform.com · License: MIT
+Privacy: https://getwaveform.com/privacy · Support: https://getwaveform.com/contact or support@adwave.com · License: MIT
