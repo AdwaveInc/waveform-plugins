@@ -60,6 +60,8 @@ If the brief asks for a whole site, the response may include a `siteTask`: follo
   If the edited page fails a check, Waveform corrects it and keeps the strongest checked version,
   which can change code you did not edit: compare `source_get` on the returned generation with
   the files you sent before telling the user what changed.
+  To save the files exactly as sent, with no review, corrections or credits charged, set
+  `skipReview: true`. The browser checks still run and appear as notes.
 - To change a whole site, call `site_task_start` with the homepage generation id, the current
   `siteId` and the requested change.
 
