@@ -38,6 +38,7 @@ Leeds. Show me the designs. Don't publish yet."
 
 ## Notes
 
+- Waveform uses AI models from OpenAI, Anthropic and Google to write and design your pages.
 - Generation uses your workspace's credits. Publishing happens only when you ask for it.
 - To use an API key instead of OAuth, see the Claude Code section of
   https://getwaveform.com/docs/agent-clients.
