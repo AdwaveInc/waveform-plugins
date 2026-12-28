@@ -15,7 +15,8 @@ skill only orders the steps. Full guides: https://getwaveform.com/docs/agent-pag
 
 1. Call `identity_get`. Tell the user which workspace you are connected to, and confirm it
    is the one they mean before any change. If the tools are missing or return 401, ask the
-   user to run `/mcp`, pick `waveform` and sign in. Signing in never starts paid work.
+   user to sign in to Waveform from Claude Code's MCP server list. Signing in never starts
+   paid work.
    Forms, domains, leads and `billing_receipt` need permissions a default sign-in doesn't
    grant. If only those tools are missing, don't ask for another sign-in: the user can do that
    work on getwaveform.com.
