@@ -1,7 +1,7 @@
 {
   "name": "waveform",
   "displayName": "Waveform",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "description": "Create, revise, download and publish Waveform landing pages and sites from Claude Code. Connects to your Waveform workspace with OAuth.",
   "author": {
     "name": "Waveform",
