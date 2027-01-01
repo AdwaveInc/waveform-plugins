@@ -2,7 +2,7 @@
   "name": "waveform",
   "displayName": "Waveform",
   "version": "0.1.0",
-  "description": "Create, revise, download and publish Waveform landing pages and sites from Cursor. Connects to your Waveform workspace with OAuth.",
+  "description": "Create, revise, download and publish Waveform landing pages and sites from Grok Build (formerly Cursor). Connects to your Waveform workspace with OAuth.",
   "author": {
     "name": "Waveform",
     "url": "https://getwaveform.com"
